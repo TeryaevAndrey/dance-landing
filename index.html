@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="wrapper">
+        <nav class="menu">
+          <ul>
+            <li><a href="#pricehref">цены</a></li>
+            <li><a href="#photohref">фото</a></li>
+            <li><a href="#videohref">видео</a></li>
+            <li>
+              <a href="tel:+88009322213" class="tel">+8 (800) 932-22-13</a>
+            </li>
+          </ul>
+          <button class="pink-btn popup">Записаться</button>
+        </nav>
+        <div class="header-burger">
+          <div></div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="main-offer">
+        <video autoplay muted loop playsinline poster="./assets/images/main_video_poster.jpg">
+          <source src="./assets/video/main_video1.mp4" type="video/mp4" />
+          Ваш браузер не поддерживает видео.
+        </video>
+        <div class="wrapper">
+          <h1>
+            Восточные танцы <br />
+            Санкт-Петербург
+          </h1>
+          <ul>
+            <li>Стань принцессой танцев</li>
+            <li>Раскрой красоту и женственность</li>
+            <li>Группы для любого уровня</li>
+            <li>АКЦИЯ! Пробный урок 700 руб</li>
+          </ul>
+          <button class="pink-btn popup">Записаться на занятия</button>
+        </div>
+      </div>
+      <div class="video-lesson">
+        <div class="wrapper">
+          <div class="video-wrap">
+            <video id="myVideo" loop playsinline>
+              <source src="./assets/video/main_video1.mp4" type="video/mp4" />
+              Ваш браузер не поддерживает видео.
+            </video>
+            <button id="playBtn" class="custom-play-btn play-btn">
+              <svg
+                width="28"
+                height="32"
+                viewBox="0 0 28 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                  fill="white"
+                />
+                <path
+                  d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                  stroke="white"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <button id="pauseBtn" class="custom-play-btn pause-btn hidden">
+              <svg
+                width="28"
+                height="32"
+                viewBox="0 0 28 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect x="4" y="4" width="6" height="24" rx="2" fill="white" />
+                <rect x="18" y="4" width="6" height="24" rx="2" fill="white" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="gallery" id="photohref">
+        <div class="wrapper">
+          <h2>Наши занятия и конкурсы</h2>
+          <p>Окунись в атмосферу наших уроков, посмотрев фото прямо сейчас!</p>
+          <div class="img-wrap">
+            <picture>
+              <source srcset="./assets/images/Photo1.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo1.png"
+                alt="Photo-1"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo2.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo2.png"
+                alt="Photo-2"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo3.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo3.png"
+                alt="Photo-3"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo4.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo4.png"
+                alt="Photo-4"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo5.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo5.png"
+                alt="Photo-5"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo6.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo6.png"
+                alt="Photo-6"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo7.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo7.png"
+                alt="Photo-7"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo8.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo8.png"
+                alt="Photo-8"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo9.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo9.png"
+                alt="Photo-9"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo10.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo10.png"
+                alt="Photo-10"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo11.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo11.png"
+                alt="Photo-11"
+                loading="lazy"
+              />
+            </picture>
+
+            <picture>
+              <source srcset="./assets/images/Photo12.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo12.png"
+                alt="Photo-12"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo13.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo13.png"
+                alt="Photo-13"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo14.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo14.png"
+                alt="Photo-14"
+                loading="lazy"
+              />
+            </picture>
+            <picture>
+              <source srcset="./assets/images/Photo15.webp" type="image/webp" />
+              <img
+                src="./assets/images/Photo15.png"
+                alt="Photo-15"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <button class="show-more-btn">Больше фото</button>
+        </div>
+      </div>
+      <div class="advantages">
+        <div class="wrapper">
+          <h2>Восточные танцы помогают:</h2>
+          <div class="adv-wrap">
+            <div class="card">
+              <div class="imwrap">
+                <picture>
+                  <source
+                    srcset="./assets/images/Card1.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./assets/images/Card1.png"
+                    alt="Card-1"
+                    loading="lazy"
+                  />
+                </picture>
+              </div>
+              <div class="content">
+                <p class="num">01</p>
+                <p class="title">Раскрыть женственность</p>
+                <p class="text">
+                  Восточные танцы — это отличный способ раскрыть женственность.
+                  С древних времён женщины знали силу танцев. Они использовали
+                  танцы как пробуждение внутренней женской силы, ритуал
+                  наполнения энергиями. Женщины Древнего Египта, Индии, японские
+                  гейши использовали танец как медитативную практику. Плавные
+                  движения, красивая музыка, все это помогает танцовщице
+                  погрузиться в медитативное состояние. В этом состоянии женщина
+                  получает доступ к своему внутреннему источнику силы
+                  и женственности.
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="imwrap">
+                <picture>
+                  <source
+                    srcset="./assets/images/Card2.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./assets/images/Card2.png"
+                    alt="Card-2"
+                    loading="lazy"
+                  />
+                </picture>
+              </div>
+              <div class="content">
+                <p class="num">02</p>
+                <p class="title">Стать очень притягательной</p>
+                <p class="text">
+                  Занимаясь восточными танцами, мы раскрываем свою внутреннюю
+                  и внешнюю красоту. Обретаем способность очаровывать собой.
+                  В нас открывается особое состояние принцессы. Мужчины начинают
+                  относиться к нам по — особенному, дарить подарки, заботиться,
+                  уделять много внимания. Мы становимся принцессами способными
+                  наполнить свою жизнь всем самым лучшим.
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="imwrap">
+                <picture>
+                  <source
+                    srcset="./assets/images/Card3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./assets/images/Card3.png"
+                    alt="Card-3"
+                    loading="lazy"
+                  />
+                </picture>
+              </div>
+              <div class="content">
+                <p class="num">03</p>
+                <p class="title">Создать фигуру мечты</p>
+                <p class="text">
+                  Занятия восточными танцами — это отличный способ улучшить
+                  фигуру. В первые 3 месяца активных тренировок ты заметишь,
+                  как подтягивается фигура, исчезают лишние килограммы,
+                  улучшается цвет лица. Восточный танец — это возможность
+                  почувствовать свою женскую природу изнутри, ощущать
+                  и наслаждаться ей в полной мере. Наши занятия помогут тебе
+                  обрести здоровое и стройное тело, повысить выносливость
+                  и гибкость.
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="imwrap">
+                <picture>
+                  <source
+                    srcset="./assets/images/Card4.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./assets/images/Card4.png"
+                    alt="Card-4"
+                    loading="lazy"
+                  />
+                </picture>
+              </div>
+              <div class="content">
+                <p class="num">04</p>
+                <p class="title">Участвовать в концертах</p>
+                <p class="text">
+                  Мы проводим концерты и конкурсы восточных танцев.
+                  Театрализованные представления, мюзиклы по мотивам восточных
+                  сказок 1001 ночь. Если тебе нравится сцена. Ты хочешь дарить
+                  танцы зрителям. Мы ждём тебя на наших концертных мероприятиях.
+                  Участие в концертах и конкурсах делает процесс обучения
+                  максимально интересным и сильно повышает самооценку. На сцене
+                  у тебя есть возможность почувствовать себя как победительница
+                  конкурса красоты.
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="imwrap">
+                <picture>
+                  <source
+                    srcset="./assets/images/Card5.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="./assets/images/Card5.png"
+                    alt="Card-5"
+                    loading="lazy"
+                  />
+                </picture>
+              </div>
+              <div class="content">
+                <p class="num">05</p>
+                <p class="title">Стать звездой танцев</p>
+                <p class="text">
+                  Восточные танцы — это очень красиво и женственно.
+                  Если ты будешь выкладывать фото и видео с занятий
+                  и выступлении, это поможет получать много внимания, лайков,
+                  подписчиков. Создать сообщество своих фанатов. На наших
+                  конкурсах и концертах мы организуем профессиональную
+                  видеосъемку. Стилисты, визажисты, фотографы помогут создать
+                  лучший образ. Мы создадим фото и видео, которые максимально
+                  передадут твою красоту и магию танца. Твоё выступление
+                  запомнится всем!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="video-gallery" id="videohref">
+        <div class="wrapper">
+          <h2>Видео занятий и конкурсов</h2>
+          <p>Окунись в атмосферу наших уроков, посмотрев видео прямо сейчас!</p>
+          <div class="vid-wrap">
+            <div class="cover" data-video="./assets/video/video1.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image1.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image1.png"
+                  alt="video-image-1"
+                  loading="lazy"
+                />
+              </picture>
+              <button class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video2.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image2.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image2.png"
+                  alt="video-image-2"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video3.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image3.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image3.png"
+                  alt="video-image-3"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video4.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image4.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image4.png"
+                  alt="video-image-4"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video5.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image5.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image5.png"
+                  alt="video-image-5"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video6.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image6.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image6.png"
+                  alt="video-image-6"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video7.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image7.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image7.png"
+                  alt="video-image-7"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video8.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image8.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image8.png"
+                  alt="video-image-8"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video9.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/video_image9.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/video_image9.png"
+                  alt="video-image-9"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/Photo10.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/Photo10.png"
+                  alt="photo-10"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/Photo11.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/Photo11.png"
+                  alt="photo-11"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video.mp4">
+              <img src="./assets/images/Photo12.png" alt="" loading="lazy" />
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/Photo13.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/Photo13.png"
+                  alt="photo-13"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/Photo14.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/Photo14.png"
+                  alt="photo-14"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="cover" data-video="./assets/video/video.mp4">
+              <picture>
+                <source
+                  srcset="./assets/images/Photo15.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="./assets/images/Photo15.png"
+                  alt="photo-15"
+                  loading="lazy"
+                />
+              </picture>
+              <button id="playBtn" class="custom-play-btn play-btn">
+                <svg
+                  width="28"
+                  height="32"
+                  viewBox="0 0 28 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.85715 1.14289L27.1429 16L0.857147 30.8572L0.85715 1.14289Z"
+                    stroke="white"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <button class="show-more-video">Больше видео</button>
+        </div>
+      </div>
+      <div class="rules">
+        <div class="wrapper">
+          <h2>Как проходят занятия</h2>
+          <div class="rul-wrap">
+            <div class="rule">
+              <picture>
+                <source srcset="./assets/images/Rectangle4401.webp" type="image/webp">
+                <img
+                  src="./assets/images/Rectangle4401.png"
+                  alt="Rectangle-4401"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <div class="rule cont">
+              <p class="num">01</p>
+              <p class="title">Рады видеть всех</p>
+              <p class="text">
+                Мы рады видеть на занятиях как начинающих, так и опытных
+                танцовщиц. Инструктор составит индивидуальную программу
+                тренировок для каждой ученицы. Ориентируясь прежде всего на ваши
+                цели, задачи и желания.
+              </p>
+            </div>
+            <div class="rule cont">
+              <p class="num">02</p>
+              <p class="title">Начинаем с простого</p>
+              <p class="text">
+                Обучение танцам в нашей школе происходит по принципу от простого
+                к сложному и основано на системном подходе. Сначала мы изучаем
+                базовые элементы, техники, движения. Инструктор все максимально
+                подробно покажет и расскажет. Потом мы соединим все отдельные
+                элементы и движения в красивый танец.
+              </p>
+            </div>
+            <div class="rule cont">
+              <p class="num">03</p>
+              <p class="title">Танец твоей мечты</p>
+              <p class="text">
+                На занятиях разбираем много разных направлений и стилей.
+                Восточные танцы — это целая планета. В мире существует более
+                50 стилей восточного танца с отличиями в движениях, костюмах
+                и динамике. У вас будет отличная возможность найти танец,
+                который максимально передаст женственность и красоту.
+              </p>
+            </div>
+            <div class="rule cont">
+              <p class="num">04</p>
+              <p class="title">Дополнительные уроки</p>
+              <p class="text">
+                В нашей школе для всех желающих проходят дополнительные занятия
+                и вебинары по красоте, правильному питанию, омоложению лица,
+                секретам гейш. Эти знания помогут раскрыть женственность, стать
+                очень притягательной и красивой.
+              </p>
+            </div>
+            <div class="rule">
+             <picture>
+                <source srcset="./assets/images/Rectangle4404.webp" type="image/webp">
+                <img
+                  src="./assets/images/Rectangle4404.png"
+                  alt="Rectangle-4404"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contacts">
+        <div class="wrapper">
+          <div class="content">
+            <h2>Контакты</h2>
+            <span>
+              <svg
+                width="32"
+                height="42"
+                viewBox="0 0 32 42"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M16 0.6875C7.38906 0.6875 0.375 7.70312 0.375 16.3125C0.375 20.7391 2.57812 25.3063 5.43437 29.5781C8.29219 33.8516 11.8656 37.825 14.8953 40.8547C15.1883 41.1476 15.5857 41.3122 16 41.3122C16.4143 41.3122 16.8117 41.1476 17.1047 40.8547C20.2031 37.7563 23.7766 33.7813 26.6172 29.5234C29.4578 25.2672 31.625 20.7297 31.625 16.3125C31.625 7.70312 24.6109 0.6875 16 0.6875ZM16 10.0625C19.4328 10.0625 22.25 12.8797 22.25 16.3125C22.25 19.7453 19.4328 22.5625 16 22.5625C12.5672 22.5625 9.75 19.7453 9.75 16.3125C9.75 12.8797 12.5672 10.0625 16 10.0625Z"
+                  fill="#F845A5"
+                />
+              </svg>
+            </span>
+            <p class="title">Санкт-Петербург</p>
+            <p class="adress">ул. Садовая 36 Д, 2 этаж</p>
+            <p class="adress">ул. Садовая 36 Д, 2 этаж</p>
+            <p class="adress">ул. Садовая 36 Д, 2 этаж</p>
+          </div>
+          <div class="map">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?um=constructor%3A80e1af8e508d6d307bff61f95a259070b60b74c4b44f1f6e6d1198e2afb9965f&amp;source=constructor"
+            ></iframe>
+            <div class="map-overlay"></div>
+          </div>
+        </div>
+      </div>
+      <div class="prices" id="pricehref">
+        <div class="wrapper">
+          <h2>Цены на занятия</h2>
+          <div class="price-wrap">
+            <div class="price-card">
+              <p class="title">Разовое занятие</p>
+              <p class="text">
+                Определи комфортно ли тебе <br />
+                с преподавателем
+              </p>
+              <p class="price">700 ₽</p>
+              <p class="note">Пробный урок</p>
+              <button>Записаться</button>
+            </div>
+            <div class="price-card">
+              <p class="title">Пакет из 3 занятий</p>
+              <p class="text">
+                Достигни своей <br />
+                небольшой цели
+              </p>
+              <p class="price">3 000 ₽</p>
+              <p class="note">Экономия 900 ₽</p>
+              <button>Записаться</button>
+            </div>
+            <div class="price-card pink">
+              <p class="title">Пакет из 6 занятий</p>
+              <p class="text">
+                Выучи танец и улучши технику <br />
+                движений
+              </p>
+              <p class="price">6 000 ₽</p>
+              <p class="note">Экономия 2 250 ₽</p>
+              <button>Записаться</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="full-img">
+        <div class="wrapper">
+          <img
+            src="./assets/images/DSC_2273_2190.jpg.webp"
+            alt=""
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrapper">
+        <div class="left">
+          <p>BELLY DANCE</p>
+          <ul>
+            <li><a href="#" target="_blank">Конфиденциальность</a></li>
+            <li><a href="#" target="_blank">Соглашение</a></li>
+            <li><a href="#" target="_blank">Cookies</a></li>
+          </ul>
+        </div>
+        <div class="mid">
+          <p>НАВИГАЦИЯ</p>
+          <ul>
+            <li><a href="#" target="_blank">Цены</a></li>
+            <li><a href="#" target="_blank">Фото</a></li>
+            <li><a href="#" target="_blank">Видео</a></li>
+            <li><a href="#" target="_blank">Адреc</a></li>
+          </ul>
+        </div>
+        <div class="right">
+          <p>КОНТАКТЫ</p>
+          <ul>
+            <li>
+              <a href="#" target="_blank" class="twitter">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  viewBox="0 0 24 24"
+                  width="48px"
+                  height="48px"
+                >
+                  <path
+                    d="M22,3.999c-0.78,0.463-2.345,1.094-3.265,1.276c-0.027,0.007-0.049,0.016-0.075,0.023c-0.813-0.802-1.927-1.299-3.16-1.299c-2.485,0-4.5,2.015-4.5,4.5c0,0.131-0.011,0.372,0,0.5c-3.353,0-5.905-1.756-7.735-4c-0.199,0.5-0.286,1.29-0.286,2.032c0,1.401,1.095,2.777,2.8,3.63c-0.314,0.081-0.66,0.139-1.02,0.139c-0.581,0-1.196-0.153-1.759-0.617c0,0.017,0,0.033,0,0.051c0,1.958,2.078,3.291,3.926,3.662c-0.375,0.221-1.131,0.243-1.5,0.243c-0.26,0-1.18-0.119-1.426-0.165c0.514,1.605,2.368,2.507,4.135,2.539c-1.382,1.084-2.341,1.486-5.171,1.486H2C3.788,19.145,6.065,20,8.347,20C15.777,20,20,14.337,20,8.999c0-0.086-0.002-0.266-0.005-0.447C19.995,8.534,20,8.517,20,8.499c0-0.027-0.008-0.053-0.008-0.08c-0.003-0.136-0.006-0.263-0.009-0.329c0.79-0.57,1.475-1.281,2.017-2.091c-0.725,0.322-1.503,0.538-2.32,0.636C20.514,6.135,21.699,4.943,22,3.999z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" class="facebook">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  viewBox="0 0 24 24"
+                  width="48px"
+                  height="48px"
+                >
+                  <path
+                    d="M12,2C6.477,2,2,6.477,2,12c0,5.013,3.693,9.153,8.505,9.876V14.65H8.031v-2.629h2.474v-1.749c0-2.896,1.411-4.167,3.818-4.167c1.153,0,1.762,0.085,2.051,0.124v2.294h-1.642c-1.022,0-1.379,0.969-1.379,2.061v1.437h2.995l-0.406,2.629h-2.588v7.247C18.235,21.236,22,17.062,22,12C22,6.477,17.523,2,12,2z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" class="youtube">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  viewBox="0 0 24 24"
+                  width="48px"
+                  height="48px"
+                >
+                  <g id="Filled">
+                    <g>
+                      <g>
+                        <path
+                          d="M10.324,9.736c-0.261-0.176-0.446-0.449-0.556-0.82c-0.11-0.371-0.165-0.864-0.165-1.479V6.598c0-0.622,0.063-1.121,0.188-1.498c0.126-0.377,0.322-0.652,0.589-0.824c0.267-0.173,0.617-0.259,1.051-0.259c0.427,0,0.769,0.088,1.027,0.264c0.258,0.176,0.446,0.451,0.565,0.824c0.119,0.374,0.179,0.872,0.179,1.493v0.839c0,0.616-0.058,1.11-0.174,1.484c-0.116,0.374-0.305,0.647-0.565,0.82C12.203,9.914,11.849,10,11.403,10C10.945,10,10.585,9.912,10.324,9.736z M11.785,8.832c0.072-0.188,0.108-0.496,0.108-0.923v-1.8c0-0.415-0.036-0.718-0.108-0.909c-0.072-0.192-0.2-0.287-0.382-0.287c-0.176,0-0.3,0.096-0.372,0.287c-0.072,0.192-0.108,0.495-0.108,0.909v1.8c0,0.427,0.034,0.735,0.104,0.923c0.069,0.188,0.195,0.283,0.377,0.283C11.585,9.114,11.713,9.02,11.785,8.832z"
+                        />
+                        <path
+                          d="M7.158,7.343L5.679,2H6.97l0.518,2.422C7.62,5.018,7.717,5.527,7.78,5.948h0.038C7.862,5.647,7.959,5.141,8.11,4.431L8.647,2h1.291L8.44,7.343v2.563H7.158V7.343z"
+                        />
+                        <path
+                          d="M17.401,4.13v5.776h-1.018l-0.113-0.707h-0.028C15.966,9.733,15.551,10,14.999,10c-0.383,0-0.666-0.126-0.848-0.377c-0.182-0.251-0.273-0.644-0.273-1.178V4.13h1.3v4.24c0,0.258,0.028,0.441,0.085,0.551c0.057,0.11,0.151,0.165,0.283,0.165c0.113,0,0.221-0.034,0.325-0.104c0.104-0.069,0.181-0.157,0.231-0.264V4.13H17.401z"
+                        />
+                      </g>
+                    </g>
+                    <g>
+                      <path
+                        d="M17.333,15.792c-0.056-0.066-0.142-0.099-0.259-0.099c-0.117,0-0.203,0.035-0.259,0.103c-0.056,0.069-0.093,0.182-0.111,0.338c-0.019,0.156-0.028,0.394-0.028,0.712v0.35h0.803v-0.35c0-0.313-0.011-0.55-0.032-0.712C17.427,15.972,17.389,15.858,17.333,15.792z"
+                      />
+                      <path
+                        d="M13.851,15.86c-0.061-0.087-0.147-0.131-0.259-0.131c-0.106,0-0.204,0.042-0.294,0.127c-0.09,0.085-0.154,0.194-0.191,0.326v2.768c0.048,0.085,0.11,0.148,0.187,0.191c0.077,0.042,0.16,0.064,0.251,0.064c0.117,0,0.209-0.042,0.278-0.127c0.069-0.085,0.118-0.228,0.147-0.43c0.029-0.201,0.044-0.48,0.044-0.835v-0.628c0-0.382-0.012-0.676-0.036-0.883C13.954,16.095,13.911,15.947,13.851,15.86z"
+                      />
+                      <path
+                        d="M19,11H5c-1.1,0-2,0.9-2,2v7c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2v-7C21,11.9,20.1,11,19,11z M7.649,19.92H6.576V14.13h-1.09v-0.883h3.253v0.883h-1.09V19.92z M11.387,19.92h-0.859l-0.095-0.597h-0.024C10.175,19.775,9.825,20,9.358,20c-0.324,0-0.562-0.106-0.716-0.318c-0.154-0.212-0.231-0.544-0.231-0.994v-3.643H9.51v3.58c0,0.217,0.024,0.373,0.072,0.465c0.048,0.093,0.127,0.139,0.239,0.139c0.095,0,0.187-0.029,0.274-0.088c0.088-0.058,0.152-0.133,0.195-0.223v-3.874h1.098V19.92z M15.119,17.876c0,0.727-0.088,1.261-0.263,1.603s-0.448,0.513-0.819,0.513c-0.207,0-0.395-0.048-0.565-0.143c-0.17-0.095-0.297-0.225-0.382-0.39h-0.024l-0.111,0.461h-0.907V13h1.058l0,2.569h0.008c0.095-0.186,0.231-0.335,0.406-0.449c0.175-0.114,0.363-0.171,0.565-0.171c0.26,0,0.464,0.069,0.612,0.207c0.148,0.138,0.256,0.361,0.322,0.668c0.066,0.308,0.099,0.735,0.099,1.281V17.876z M18.514,17.848h-1.837v0.247c0,0.313,0.009,0.548,0.028,0.704c0.019,0.156,0.057,0.271,0.115,0.342c0.058,0.072,0.148,0.107,0.27,0.107c0.164,0,0.277-0.064,0.338-0.191c0.061-0.127,0.094-0.339,0.099-0.636l0.947,0.056c0.005,0.042,0.008,0.101,0.008,0.175c0,0.451-0.123,0.788-0.37,1.01c-0.247,0.223-0.595,0.334-1.046,0.334c-0.541,0-0.92-0.17-1.138-0.509c-0.218-0.339-0.326-0.864-0.326-1.575V17.06c0-0.732,0.113-1.266,0.338-1.603c0.225-0.337,0.611-0.505,1.157-0.505c0.376,0,0.665,0.069,0.867,0.207c0.201,0.138,0.343,0.353,0.426,0.644c0.082,0.292,0.123,0.695,0.123,1.209V17.848z"
+                      />
+                    </g>
+                  </g>
+                  <g id="Outlined" style="display: none">
+                    <g style="display: inline">
+                      <g>
+                        <path
+                          d="M10.324,9.736c-0.261-0.176-0.446-0.449-0.556-0.82c-0.11-0.371-0.165-0.864-0.165-1.479V6.598c0-0.622,0.063-1.121,0.188-1.498c0.126-0.377,0.322-0.652,0.589-0.824c0.267-0.173,0.617-0.259,1.051-0.259c0.427,0,0.769,0.088,1.027,0.264c0.258,0.176,0.446,0.451,0.565,0.824c0.119,0.374,0.179,0.872,0.179,1.493v0.839c0,0.616-0.058,1.11-0.174,1.484c-0.116,0.374-0.305,0.647-0.565,0.82C12.203,9.914,11.849,10,11.403,10C10.945,10,10.585,9.912,10.324,9.736z M11.785,8.832c0.072-0.188,0.108-0.496,0.108-0.923v-1.8c0-0.415-0.036-0.718-0.108-0.909c-0.072-0.192-0.2-0.287-0.382-0.287c-0.176,0-0.3,0.096-0.372,0.287c-0.072,0.192-0.108,0.495-0.108,0.909v1.8c0,0.427,0.034,0.735,0.104,0.923c0.069,0.188,0.195,0.283,0.377,0.283C11.585,9.114,11.713,9.02,11.785,8.832z"
+                        />
+                        <path
+                          d="M7.158,7.343L5.679,2H6.97l0.518,2.422C7.62,5.018,7.717,5.527,7.78,5.948h0.038C7.862,5.647,7.959,5.141,8.11,4.431L8.647,2h1.291L8.44,7.343v2.563H7.158V7.343z"
+                        />
+                        <path
+                          d="M17.401,4.13v5.776h-1.018l-0.113-0.707h-0.028C15.966,9.733,15.551,10,14.999,10c-0.383,0-0.666-0.126-0.848-0.377c-0.182-0.251-0.273-0.644-0.273-1.178V4.13h1.3v4.24c0,0.258,0.028,0.441,0.085,0.551c0.057,0.11,0.151,0.165,0.283,0.165c0.113,0,0.221-0.034,0.325-0.104c0.104-0.069,0.181-0.157,0.231-0.264V4.13H17.401z"
+                        />
+                      </g>
+                    </g>
+                    <g style="display: inline">
+                      <path
+                        d="M17.333,15.792c-0.056-0.066-0.142-0.099-0.259-0.099c-0.117,0-0.203,0.035-0.259,0.103c-0.056,0.069-0.093,0.182-0.111,0.338c-0.019,0.156-0.028,0.394-0.028,0.712v0.35h0.803v-0.35c0-0.313-0.011-0.55-0.032-0.712C17.427,15.972,17.389,15.858,17.333,15.792z"
+                      />
+                      <path
+                        d="M13.851,15.86c-0.061-0.087-0.147-0.131-0.259-0.131c-0.106,0-0.204,0.042-0.294,0.127c-0.09,0.085-0.154,0.194-0.191,0.326v2.768c0.048,0.085,0.11,0.148,0.187,0.191c0.077,0.042,0.16,0.064,0.251,0.064c0.117,0,0.209-0.042,0.278-0.127c0.069-0.085,0.118-0.228,0.147-0.43c0.029-0.201,0.044-0.48,0.044-0.835v-0.628c0-0.382-0.012-0.676-0.036-0.883C13.954,16.095,13.911,15.947,13.851,15.86z"
+                      />
+                      <path
+                        d="M19,11H5c-1.1,0-2,0.9-2,2v7c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2v-7C21,11.9,20.1,11,19,11z M7.649,19.92H6.576V14.13h-1.09v-0.883h3.253v0.883h-1.09V19.92z M11.387,19.92h-0.859l-0.095-0.597h-0.024C10.175,19.775,9.825,20,9.358,20c-0.324,0-0.562-0.106-0.716-0.318c-0.154-0.212-0.231-0.544-0.231-0.994v-3.643H9.51v3.58c0,0.217,0.024,0.373,0.072,0.465c0.048,0.093,0.127,0.139,0.239,0.139c0.095,0,0.187-0.029,0.274-0.088c0.088-0.058,0.152-0.133,0.195-0.223v-3.874h1.098V19.92z M15.119,17.876c0,0.727-0.088,1.261-0.263,1.603s-0.448,0.513-0.819,0.513c-0.207,0-0.395-0.048-0.565-0.143c-0.17-0.095-0.297-0.225-0.382-0.39h-0.024l-0.111,0.461h-0.907V13h1.058l0,2.569h0.008c0.095-0.186,0.231-0.335,0.406-0.449c0.175-0.114,0.363-0.171,0.565-0.171c0.26,0,0.464,0.069,0.612,0.207c0.148,0.138,0.256,0.361,0.322,0.668c0.066,0.308,0.099,0.735,0.099,1.281V17.876z M18.514,17.848h-1.837v0.247c0,0.313,0.009,0.548,0.028,0.704c0.019,0.156,0.057,0.271,0.115,0.342c0.058,0.072,0.148,0.107,0.27,0.107c0.164,0,0.277-0.064,0.338-0.191c0.061-0.127,0.094-0.339,0.099-0.636l0.947,0.056c0.005,0.042,0.008,0.101,0.008,0.175c0,0.451-0.123,0.788-0.37,1.01c-0.247,0.223-0.595,0.334-1.046,0.334c-0.541,0-0.92-0.17-1.138-0.509c-0.218-0.339-0.326-0.864-0.326-1.575V17.06c0-0.732,0.113-1.266,0.338-1.603c0.225-0.337,0.611-0.505,1.157-0.505c0.376,0,0.665,0.069,0.867,0.207c0.201,0.138,0.343,0.353,0.426,0.644c0.082,0.292,0.123,0.695,0.123,1.209V17.848z"
+                      />
+                    </g>
+                  </g>
+                  <g id="Rounded" style="display: none">
+                    <g style="display: inline">
+                      <g>
+                        <path
+                          d="M10.515,9.736c-0.261-0.176-0.446-0.449-0.556-0.82c-0.11-0.371-0.165-0.864-0.165-1.479V6.598c0-0.622,0.063-1.121,0.188-1.498c0.126-0.377,0.322-0.652,0.589-0.824c0.267-0.173,0.617-0.259,1.051-0.259c0.427,0,0.769,0.088,1.027,0.264c0.258,0.176,0.446,0.451,0.565,0.824c0.119,0.374,0.179,0.872,0.179,1.493v0.839c0,0.616-0.058,1.11-0.174,1.484c-0.116,0.374-0.305,0.647-0.565,0.82C12.393,9.914,12.04,10,11.594,10C11.136,10,10.776,9.912,10.515,9.736z M11.976,8.832c0.072-0.188,0.108-0.496,0.108-0.923v-1.8c0-0.415-0.036-0.718-0.108-0.909c-0.072-0.192-0.2-0.287-0.382-0.287c-0.176,0-0.3,0.096-0.372,0.287c-0.072,0.192-0.108,0.495-0.108,0.909v1.8c0,0.427,0.034,0.735,0.104,0.923c0.069,0.188,0.195,0.283,0.377,0.283C11.776,9.114,11.904,9.02,11.976,8.832z"
+                        />
+                        <path
+                          d="M7.349,7.343L6.083,2.77C5.976,2.383,6.267,2,6.669,2h0c0.287,0,0.535,0.2,0.595,0.481l0.415,1.941c0.132,0.597,0.229,1.106,0.292,1.526h0.038C8.052,5.647,8.15,5.141,8.301,4.431l0.432-1.954C8.794,2.198,9.041,2,9.326,2h0.001c0.403,0,0.694,0.384,0.585,0.772L8.63,7.343v1.922c0,0.354-0.287,0.641-0.641,0.641h0c-0.354,0-0.641-0.287-0.641-0.641V7.343z"
+                        />
+                        <path
+                          d="M17.592,4.78v4.577c0,0.303-0.246,0.549-0.549,0.549l0,0c-0.27,0-0.5-0.196-0.542-0.462l-0.039-0.244h-0.028C16.157,9.733,15.742,10,15.19,10c-0.383,0-0.666-0.126-0.848-0.377c-0.182-0.251-0.273-0.644-0.273-1.178V4.78c0-0.359,0.291-0.65,0.65-0.65h0c0.359,0,0.65,0.291,0.65,0.65v3.59c0,0.258,0.028,0.441,0.085,0.551c0.057,0.11,0.151,0.165,0.283,0.165c0.113,0,0.221-0.034,0.325-0.104c0.104-0.069,0.181-0.157,0.231-0.264V4.78c0-0.359,0.291-0.65,0.65-0.65h0C17.301,4.13,17.592,4.421,17.592,4.78z"
+                        />
+                      </g>
+                    </g>
+                    <g style="display: inline">
+                      <path
+                        d="M17.333,15.792c-0.056-0.066-0.142-0.099-0.259-0.099c-0.117,0-0.203,0.035-0.259,0.103c-0.056,0.069-0.093,0.182-0.111,0.338c-0.019,0.156-0.028,0.394-0.028,0.712v0.35h0.803v-0.35c0-0.313-0.011-0.55-0.032-0.712C17.427,15.972,17.389,15.858,17.333,15.792z"
+                      />
+                      <path
+                        d="M13.851,15.86c-0.061-0.087-0.147-0.131-0.259-0.131c-0.106,0-0.204,0.042-0.294,0.127c-0.09,0.085-0.154,0.194-0.191,0.326v2.768c0.048,0.085,0.11,0.148,0.187,0.191c0.077,0.042,0.16,0.064,0.251,0.064c0.117,0,0.209-0.042,0.278-0.127c0.069-0.085,0.118-0.228,0.147-0.43c0.029-0.201,0.044-0.48,0.044-0.835v-0.628c0-0.382-0.012-0.676-0.036-0.883C13.954,16.095,13.911,15.947,13.851,15.86z"
+                      />
+                      <path
+                        d="M19,11H5c-1.1,0-2,0.9-2,2v7c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2v-7C21,11.9,20.1,11,19,11z M7.112,19.92L7.112,19.92c-0.297,0-0.537-0.24-0.537-0.537V14.13H5.927c-0.244,0-0.441-0.198-0.441-0.441l0,0c0-0.244,0.198-0.441,0.441-0.441h2.37c0.244,0,0.441,0.198,0.441,0.441l0,0c0,0.244-0.198,0.441-0.441,0.441H7.649v5.254C7.649,19.68,7.409,19.92,7.112,19.92z M10.923,19.92L10.923,19.92c-0.228,0-0.422-0.165-0.458-0.39l-0.033-0.206h-0.024C10.175,19.775,9.825,20,9.358,20c-0.324,0-0.562-0.106-0.716-0.318c-0.154-0.212-0.231-0.544-0.231-0.994v-3.094c0-0.303,0.246-0.549,0.549-0.549h0c0.303,0,0.549,0.246,0.549,0.549v3.031c0,0.217,0.024,0.373,0.072,0.465c0.048,0.093,0.127,0.139,0.239,0.139c0.095,0,0.187-0.029,0.274-0.088c0.088-0.058,0.152-0.133,0.195-0.223v-3.325c0-0.303,0.246-0.549,0.549-0.549h0c0.303,0,0.549,0.246,0.549,0.549v3.864C11.387,19.713,11.179,19.92,10.923,19.92z M15.119,17.876c0,0.727-0.088,1.261-0.263,1.603s-0.448,0.513-0.819,0.513c-0.207,0-0.395-0.048-0.565-0.143c-0.17-0.095-0.297-0.225-0.382-0.39h-0.024l-0.018,0.073c-0.055,0.228-0.259,0.388-0.493,0.388h0c-0.28,0-0.507-0.227-0.507-0.507v-5.884c0-0.292,0.237-0.529,0.529-0.529h0c0.292,0,0.529,0.237,0.529,0.529l0,2.04h0.008c0.095-0.186,0.231-0.335,0.406-0.449c0.175-0.114,0.363-0.171,0.565-0.171c0.26,0,0.464,0.069,0.612,0.207c0.148,0.138,0.256,0.361,0.322,0.668c0.066,0.308,0.099,0.735,0.099,1.281V17.876z M18.514,17.295c0,0.305-0.248,0.553-0.553,0.553h-1.284v0.247c0,0.313,0.009,0.548,0.028,0.704c0.019,0.156,0.057,0.271,0.115,0.342c0.058,0.072,0.148,0.107,0.27,0.107c0.164,0,0.277-0.064,0.338-0.191c0.027-0.057,0.049-0.132,0.065-0.224c0.041-0.234,0.255-0.399,0.492-0.385v0c0.284,0.017,0.494,0.28,0.438,0.559c-0.056,0.277-0.158,0.516-0.312,0.655c-0.247,0.223-0.595,0.334-1.046,0.334c-0.541,0-0.92-0.17-1.138-0.509c-0.218-0.339-0.326-0.864-0.326-1.575V17.06c0-0.732,0.113-1.266,0.338-1.603c0.225-0.337,0.611-0.505,1.157-0.505c0.376,0,0.665,0.069,0.867,0.207c0.201,0.138,0.343,0.353,0.426,0.644c0.082,0.292,0.123,0.695,0.123,1.209V17.295z"
+                      />
+                    </g>
+                  </g>
+                  <g id="two_x5F_tone" style="display: none">
+                    <g style="display: inline">
+                      <g>
+                        <path
+                          d="M10.324,9.736c-0.261-0.176-0.446-0.449-0.556-0.82c-0.11-0.371-0.165-0.864-0.165-1.479V6.598c0-0.622,0.063-1.121,0.188-1.498c0.126-0.377,0.322-0.652,0.589-0.824c0.267-0.173,0.617-0.259,1.051-0.259c0.427,0,0.769,0.088,1.027,0.264c0.258,0.176,0.446,0.451,0.565,0.824c0.119,0.374,0.179,0.872,0.179,1.493v0.839c0,0.616-0.058,1.11-0.174,1.484c-0.116,0.374-0.305,0.647-0.565,0.82C12.203,9.914,11.849,10,11.403,10C10.945,10,10.585,9.912,10.324,9.736z M11.785,8.832c0.072-0.188,0.108-0.496,0.108-0.923v-1.8c0-0.415-0.036-0.718-0.108-0.909c-0.072-0.192-0.2-0.287-0.382-0.287c-0.176,0-0.3,0.096-0.372,0.287c-0.072,0.192-0.108,0.495-0.108,0.909v1.8c0,0.427,0.034,0.735,0.104,0.923c0.069,0.188,0.195,0.283,0.377,0.283C11.585,9.114,11.713,9.02,11.785,8.832z"
+                        />
+                        <path
+                          d="M7.158,7.343L5.679,2H6.97l0.518,2.422C7.62,5.018,7.717,5.527,7.78,5.948h0.038C7.862,5.647,7.959,5.141,8.11,4.431L8.647,2h1.291L8.44,7.343v2.563H7.158V7.343z"
+                        />
+                        <path
+                          d="M17.401,4.13v5.776h-1.018l-0.113-0.707h-0.028C15.966,9.733,15.551,10,14.999,10c-0.383,0-0.666-0.126-0.848-0.377c-0.182-0.251-0.273-0.644-0.273-1.178V4.13h1.3v4.24c0,0.258,0.028,0.441,0.085,0.551c0.057,0.11,0.151,0.165,0.283,0.165c0.113,0,0.221-0.034,0.325-0.104c0.104-0.069,0.181-0.157,0.231-0.264V4.13H17.401z"
+                        />
+                      </g>
+                    </g>
+                    <g style="display: inline">
+                      <path
+                        d="M17.333,15.792c-0.056-0.066-0.142-0.099-0.259-0.099c-0.117,0-0.203,0.035-0.259,0.103c-0.056,0.069-0.093,0.182-0.111,0.338c-0.019,0.156-0.028,0.394-0.028,0.712v0.35h0.803v-0.35c0-0.313-0.011-0.55-0.032-0.712C17.427,15.972,17.389,15.858,17.333,15.792z"
+                      />
+                      <path
+                        d="M13.851,15.86c-0.061-0.087-0.147-0.131-0.259-0.131c-0.106,0-0.204,0.042-0.294,0.127c-0.09,0.085-0.154,0.194-0.191,0.326v2.768c0.048,0.085,0.11,0.148,0.187,0.191c0.077,0.042,0.16,0.064,0.251,0.064c0.117,0,0.209-0.042,0.278-0.127c0.069-0.085,0.118-0.228,0.147-0.43c0.029-0.201,0.044-0.48,0.044-0.835v-0.628c0-0.382-0.012-0.676-0.036-0.883C13.954,16.095,13.911,15.947,13.851,15.86z"
+                      />
+                      <path
+                        d="M19,11H5c-1.1,0-2,0.9-2,2v7c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2v-7C21,11.9,20.1,11,19,11z M7.649,19.92H6.576V14.13h-1.09v-0.883h3.253v0.883h-1.09V19.92z M11.387,19.92h-0.859l-0.095-0.597h-0.024C10.175,19.775,9.825,20,9.358,20c-0.324,0-0.562-0.106-0.716-0.318c-0.154-0.212-0.231-0.544-0.231-0.994v-3.643H9.51v3.58c0,0.217,0.024,0.373,0.072,0.465c0.048,0.093,0.127,0.139,0.239,0.139c0.095,0,0.187-0.029,0.274-0.088c0.088-0.058,0.152-0.133,0.195-0.223v-3.874h1.098V19.92z M15.119,17.876c0,0.727-0.088,1.261-0.263,1.603s-0.448,0.513-0.819,0.513c-0.207,0-0.395-0.048-0.565-0.143c-0.17-0.095-0.297-0.225-0.382-0.39h-0.024l-0.111,0.461h-0.907V13h1.058l0,2.569h0.008c0.095-0.186,0.231-0.335,0.406-0.449c0.175-0.114,0.363-0.171,0.565-0.171c0.26,0,0.464,0.069,0.612,0.207c0.148,0.138,0.256,0.361,0.322,0.668c0.066,0.308,0.099,0.735,0.099,1.281V17.876z M18.514,17.848h-1.837v0.247c0,0.313,0.009,0.548,0.028,0.704c0.019,0.156,0.057,0.271,0.115,0.342c0.058,0.072,0.148,0.107,0.27,0.107c0.164,0,0.277-0.064,0.338-0.191c0.061-0.127,0.094-0.339,0.099-0.636l0.947,0.056c0.005,0.042,0.008,0.101,0.008,0.175c0,0.451-0.123,0.788-0.37,1.01c-0.247,0.223-0.595,0.334-1.046,0.334c-0.541,0-0.92-0.17-1.138-0.509c-0.218-0.339-0.326-0.864-0.326-1.575V17.06c0-0.732,0.113-1.266,0.338-1.603c0.225-0.337,0.611-0.505,1.157-0.505c0.376,0,0.665,0.069,0.867,0.207c0.201,0.138,0.343,0.353,0.426,0.644c0.082,0.292,0.123,0.695,0.123,1.209V17.848z"
+                      />
+                    </g>
+                  </g>
+                  <g id="sharp" style="display: none">
+                    <g style="display: inline">
+                      <g>
+                        <path
+                          d="M10.324,9.736c-0.261-0.176-0.446-0.449-0.556-0.82c-0.11-0.371-0.165-0.864-0.165-1.479V6.598c0-0.622,0.063-1.121,0.188-1.498c0.126-0.377,0.322-0.652,0.589-0.824c0.267-0.173,0.617-0.259,1.051-0.259c0.427,0,0.769,0.088,1.027,0.264c0.258,0.176,0.446,0.451,0.565,0.824c0.119,0.374,0.179,0.872,0.179,1.493v0.839c0,0.616-0.058,1.11-0.174,1.484c-0.116,0.374-0.305,0.647-0.565,0.82C12.203,9.914,11.849,10,11.403,10C10.945,10,10.585,9.912,10.324,9.736z M11.785,8.832c0.072-0.188,0.108-0.496,0.108-0.923v-1.8c0-0.415-0.036-0.718-0.108-0.909c-0.072-0.192-0.2-0.287-0.382-0.287c-0.176,0-0.3,0.096-0.372,0.287c-0.072,0.192-0.108,0.495-0.108,0.909v1.8c0,0.427,0.034,0.735,0.104,0.923c0.069,0.188,0.195,0.283,0.377,0.283C11.585,9.114,11.713,9.02,11.785,8.832z"
+                        />
+                        <path
+                          d="M7.158,7.343L5.679,2H6.97l0.518,2.422C7.62,5.018,7.717,5.527,7.78,5.948h0.038C7.862,5.647,7.959,5.141,8.11,4.431L8.647,2h1.291L8.44,7.343v2.563H7.158V7.343z"
+                        />
+                        <path
+                          d="M17.401,4.13v5.776h-1.018l-0.113-0.707h-0.028C15.966,9.733,15.551,10,14.999,10c-0.383,0-0.666-0.126-0.848-0.377c-0.182-0.251-0.273-0.644-0.273-1.178V4.13h1.3v4.24c0,0.258,0.028,0.441,0.085,0.551c0.057,0.11,0.151,0.165,0.283,0.165c0.113,0,0.221-0.034,0.325-0.104c0.104-0.069,0.181-0.157,0.231-0.264V4.13H17.401z"
+                        />
+                      </g>
+                    </g>
+                    <g style="display: inline">
+                      <path
+                        d="M17.333,15.792c-0.056-0.066-0.142-0.099-0.259-0.099c-0.117,0-0.203,0.035-0.259,0.103c-0.056,0.069-0.093,0.182-0.111,0.338c-0.019,0.156-0.028,0.394-0.028,0.712v0.35h0.803v-0.35c0-0.313-0.011-0.55-0.032-0.712C17.427,15.972,17.389,15.858,17.333,15.792z"
+                      />
+                      <path
+                        d="M13.851,15.86c-0.061-0.087-0.147-0.131-0.259-0.131c-0.106,0-0.204,0.042-0.294,0.127c-0.09,0.085-0.154,0.194-0.191,0.326v2.768c0.048,0.085,0.11,0.148,0.187,0.191c0.077,0.042,0.16,0.064,0.251,0.064c0.117,0,0.209-0.042,0.278-0.127c0.069-0.085,0.118-0.228,0.147-0.43c0.029-0.201,0.044-0.48,0.044-0.835v-0.628c0-0.382-0.012-0.676-0.036-0.883C13.954,16.095,13.911,15.947,13.851,15.86z"
+                      />
+                      <path
+                        d="M21,11H3v11h18V11z M7.649,19.92H6.576V14.13h-1.09v-0.883h3.253v0.883h-1.09V19.92z M11.387,19.92h-0.859l-0.095-0.597h-0.024C10.175,19.775,9.825,20,9.358,20c-0.324,0-0.562-0.106-0.716-0.318c-0.154-0.212-0.231-0.544-0.231-0.994v-3.643H9.51v3.58c0,0.217,0.024,0.373,0.072,0.465c0.048,0.093,0.127,0.139,0.239,0.139c0.095,0,0.187-0.029,0.274-0.088c0.088-0.058,0.152-0.133,0.195-0.223v-3.874h1.098V19.92z M15.119,17.876c0,0.727-0.088,1.261-0.263,1.603s-0.448,0.513-0.819,0.513c-0.207,0-0.395-0.048-0.565-0.143c-0.17-0.095-0.297-0.225-0.382-0.39h-0.024l-0.111,0.461h-0.907V13h1.058l0,2.569h0.008c0.095-0.186,0.231-0.335,0.406-0.449c0.175-0.114,0.363-0.171,0.565-0.171c0.26,0,0.464,0.069,0.612,0.207c0.148,0.138,0.256,0.361,0.322,0.668c0.066,0.308,0.099,0.735,0.099,1.281V17.876z M18.514,17.848h-1.837v0.247c0,0.313,0.009,0.548,0.028,0.704c0.019,0.156,0.057,0.271,0.115,0.342c0.058,0.072,0.148,0.107,0.27,0.107c0.164,0,0.277-0.064,0.338-0.191c0.061-0.127,0.094-0.339,0.099-0.636l0.947,0.056c0.005,0.042,0.008,0.101,0.008,0.175c0,0.451-0.123,0.788-0.37,1.01c-0.247,0.223-0.595,0.334-1.046,0.334c-0.541,0-0.92-0.17-1.138-0.509c-0.218-0.339-0.326-0.864-0.326-1.575V17.06c0-0.732,0.113-1.266,0.338-1.603c0.225-0.337,0.611-0.505,1.157-0.505c0.376,0,0.665,0.069,0.867,0.207c0.201,0.138,0.343,0.353,0.426,0.644c0.082,0.292,0.123,0.695,0.123,1.209V17.848z"
+                      />
+                    </g>
+                  </g>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" class="instagram">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  viewBox="0 0 24 24"
+                  width="48px"
+                  height="48px"
+                >
+                  <g id="Filled">
+                    <path
+                      d="M16,3H8C5.239,3,3,5.239,3,8v8c0,2.761,2.239,5,5,5h8c2.761,0,5-2.239,5-5V8C21,5.239,18.761,3,16,3z M12,17c-2.761,0-5-2.239-5-5s2.239-5,5-5s5,2.239,5,5S14.761,17,12,17z M18,7c-0.552,0-1-0.448-1-1s0.448-1,1-1s1,0.448,1,1S18.552,7,18,7z"
+                    />
+                    <circle cx="12" cy="12" r="3" />
+                  </g>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyrights">
+        <div class="wrapper">
+          <p>
+            © 2025 Belly Dance School |
+            <span>eCommerce design by 'Your Name'</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <div class="modal" id="imgModal">
+      <div class="modal__overlay"></div>
+      <div class="modal__content">
+        <button class="modal__close" aria-label="Закрыть">&times;</button>
+        <img src="#" alt="" class="modal__img" />
+      </div>
+    </div>
+    <div class="modal" id="video-modal">
+      <div class="modal-content">
+        <button class="modal__close" aria-label="Закрыть">&times;</button>
+        <video id="video-player" controls>
+          <source src="" type="video/mp4" />
+          Ваш браузер не поддерживает воспроизведение видео.
+        </video>
+      </div>
+    </div>
+    <div class="popup-form" id="popup">
+      <div class="popup-wrapper">
+        <button class="close-popup">&#10006;</button>
+        <p>перезвоните мне</p>
+        <form id="callbackForm" action="sendmail.php" method="POST">
+          <input
+            type="text"
+            name="username"
+            id="username"
+            placeholder="*Ваше имя"
+          />
+          <input type="tel" name="phone" id="phone" placeholder="*Телефон" />
+          <button type="submit" class="pink-btn">Жду звонка</button>
+          <label for="policy">
+            <input type="checkbox" name="policy" id="policy" checked />
+            <span>
+              Я согласна на обработку моих персональных данных в соответствии с
+              <a href="#" target="_blank">Политикой конфиденциальности</a>
+            </span>
+          </label>
+          <div class="error empty" id="formErrors"></div>
+        </form>
+      </div>
+    </div>
+    <script src="./script/video.js" defer></script>
+    <script src="./script/gallery.js" defer></script>
+    <script src="./script/map.js" defer></script>
+    <script src="./script/popup.js" defer></script>
+    <script src="./script/videogallery.js" defer></script>
+    <script src="./script/menu.js" defer></script>
+  </body>
+</html>
